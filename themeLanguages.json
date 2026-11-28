@@ -1320,22 +1320,22 @@
     "version": "2.0.3"
   },
   "aagaz-startup-fr_FR": {
-    "path": "aagaz-startup/1.2.7/fr_FR",
-    "rev": "2438941",
-    "sha256": "07fagcqq80bf6b1zsglxh7qa3fik8k29m20njxfgsfvs60345lbw",
-    "version": "1.2.7"
+    "path": "aagaz-startup/1.2.8/fr_FR",
+    "rev": "2588695",
+    "sha256": "1s9s02x0jsvjqb44kfsfd5xs9k9svhsy1ilqfs5dixv64d1nkpxw",
+    "version": "1.2.8"
   },
   "aagaz-startup-ru_RU": {
-    "path": "aagaz-startup/1.2.7/ru_RU",
-    "rev": "2438942",
+    "path": "aagaz-startup/1.2.8/ru_RU",
+    "rev": "2588696",
     "sha256": "09pzygnjf1qc0va9gnx63zcf5l9nywfsb52bpwpzrn0x0q8vh49a",
-    "version": "1.2.7"
+    "version": "1.2.8"
   },
   "aagaz-startup-sr_RS": {
-    "path": "aagaz-startup/1.2.7/sr_RS",
-    "rev": "2527869",
+    "path": "aagaz-startup/1.2.8/sr_RS",
+    "rev": "2588697",
     "sha256": "07j96n0y7194d5w9zcbhadm0zman6mpk7c6q3cs3gbb7dddxpkzz",
-    "version": "1.2.7"
+    "version": "1.2.8"
   },
   "aahana-ar": {
     "path": "aahana/1.1.15/ar",
@@ -1726,6 +1726,12 @@
     "rev": "1132610",
     "sha256": "0761l7bgnpwkkr3vz5wn3xqpbkljx4i48bxi0s77r3x7nzfdnp8i",
     "version": "1.1.1"
+  },
+  "abel-es_ES": {
+    "path": "abel/1.2/es_ES",
+    "rev": "2588737",
+    "sha256": "0lj2p7gh1570h9d2034a4iqazxf250nxj65b7hm82hh8l5psnw9x",
+    "version": "1.2"
   },
   "abel-it_IT": {
     "path": "abel/1.2/it_IT",
@@ -6385,8 +6391,8 @@
   },
   "affiliate-marketingly-es_ES": {
     "path": "affiliate-marketingly/2.2/es_ES",
-    "rev": "2431864",
-    "sha256": "02d3f1djz45sy7rvjpc17hjizwdmgk1smaxk13c1bcy5m1q7jwh6",
+    "rev": "2588720",
+    "sha256": "0zv89wl6xp6asrjsp863v2p8rgk53iavk5bl2scf2ri12aggyfqs",
     "version": "2.2"
   },
   "affiliate-marketingly-nl_NL": {
@@ -6427,8 +6433,8 @@
   },
   "affiliate-newspaperly-es_ES": {
     "path": "affiliate-newspaperly/1.1.1/es_ES",
-    "rev": "2431877",
-    "sha256": "18chfca37pm9dayn6ws4yvaq3b3wihmzl45fjd4raiadbvkaahqm",
+    "rev": "2588717",
+    "sha256": "0qvp5v10j9q50fjlfds1700qdzsd1icxivfpkmcqcizmvknllgmv",
     "version": "1.1.1"
   },
   "affiliate-newspaperly-nl_NL": {
@@ -16939,8 +16945,8 @@
   },
   "ariletech-es_ES": {
     "path": "ariletech/15.3/es_ES",
-    "rev": "2586500",
-    "sha256": "0bvi4j068ai4d6k6a75kkrpy5xq6vryzyjk9blsfzpsjz012far3",
+    "rev": "2588707",
+    "sha256": "1zjwv9yxd1zkbzf42xkmhhmq6yr8cncph8yhpdxgx76wqhmfzcpp",
     "version": "15.3"
   },
   "ariletech-nl_NL": {
@@ -20575,8 +20581,8 @@
   },
   "astra-fr_FR": {
     "path": "astra/4.14.3/fr_FR",
-    "rev": "2588644",
-    "sha256": "1rliml845dgdvm48rph5lvfkkyxhz14cp01wj0i49fqiq6837d6a",
+    "rev": "2588898",
+    "sha256": "1ykix8aa63byjhs870j1jw24dmrfksm850gf687syrpswzraz46f",
     "version": "4.14.3"
   },
   "astra-gl_ES": {
@@ -23035,8 +23041,8 @@
   },
   "auto-dealer-lite-es_ES": {
     "path": "auto-dealer-lite/7.9.3/es_ES",
-    "rev": "2501029",
-    "sha256": "16nxdf1fl6vcn9m2x7b5fkwh1iqhil5i5hlazslc6fhfk4fhd97m",
+    "rev": "2589482",
+    "sha256": "13ybc2h5k71ya6m70jwfwnaxzaq1lqww0ajzxqi933xb8f1x3a54",
     "version": "7.9.3"
   },
   "auto-dealer-lite-ru_RU": {
@@ -25734,40 +25740,46 @@
     "version": "1.8.7"
   },
   "avvy-de_DE": {
-    "path": "avvy/1.1.60/de_DE",
-    "rev": "2461100",
+    "path": "avvy/1.1.64/de_DE",
+    "rev": "2588722",
     "sha256": "1957vrb1bqjj1nwzvz01c4gzvhy69agw2hfp9kvd201fv0zb4apd",
-    "version": "1.1.60"
+    "version": "1.1.64"
   },
   "avvy-de_DE_formal": {
-    "path": "avvy/1.1.60/de_DE_formal",
-    "rev": "2461101",
+    "path": "avvy/1.1.64/de_DE_formal",
+    "rev": "2588723",
     "sha256": "0il9fm0mdxmxrv6mqwlc3wjgswaaxdmb99mnxjrai3n7rn8831px",
-    "version": "1.1.60"
+    "version": "1.1.64"
+  },
+  "avvy-es_ES": {
+    "path": "avvy/1.1.64/es_ES",
+    "rev": "2588726",
+    "sha256": "1fsvdqarajk5d76m1gh491bpydcybmi0bka2ykmcfdgwrgj48l8g",
+    "version": "1.1.64"
   },
   "avvy-nl_NL": {
-    "path": "avvy/1.1.60/nl_NL",
-    "rev": "2461099",
+    "path": "avvy/1.1.64/nl_NL",
+    "rev": "2588721",
     "sha256": "0g5v25wgdb74ghx93mvfyyq8rhdfjdkpshy23nj8hfi5phgyn395",
-    "version": "1.1.60"
+    "version": "1.1.64"
   },
   "avvy-ru_RU": {
-    "path": "avvy/1.1.60/ru_RU",
-    "rev": "2461102",
+    "path": "avvy/1.1.64/ru_RU",
+    "rev": "2588724",
     "sha256": "02zn4v2zyj56h1zn32qk1yn593mgx8lrvllpppk82qfzvbxwxaps",
-    "version": "1.1.60"
+    "version": "1.1.64"
   },
   "avvy-sr_RS": {
-    "path": "avvy/1.1.60/sr_RS",
-    "rev": "2461103",
+    "path": "avvy/1.1.64/sr_RS",
+    "rev": "2588725",
     "sha256": "1j990shwhiirfqyv5s3p1bj07ha6fb3657dxgkqkikn3w1a7qnwq",
-    "version": "1.1.60"
+    "version": "1.1.64"
   },
   "avvy-uk": {
-    "path": "avvy/1.1.60/uk",
-    "rev": "2461104",
+    "path": "avvy/1.1.64/uk",
+    "rev": "2588727",
     "sha256": "14q4y74b00jq8fibc89qmlk8pq6bzbdw0d1xxf6g79sxcd7lwxqk",
-    "version": "1.1.60"
+    "version": "1.1.64"
   },
   "awaken-es_CL": {
     "path": "awaken/2.3.1/es_CL",
@@ -50820,28 +50832,28 @@
     "version": "114"
   },
   "book-publisher-agency-lo": {
-    "path": "book-publisher-agency/0.6.2/lo",
-    "rev": "2543171",
+    "path": "book-publisher-agency/0.6.4/lo",
+    "rev": "2589034",
     "sha256": "1f896ma4lb9ki1f9g13h0ppcz69f89ix6w2s376x8zqp114ywzhi",
-    "version": "0.6.2"
+    "version": "0.6.4"
   },
   "book-publisher-agency-ru_RU": {
-    "path": "book-publisher-agency/0.6.2/ru_RU",
-    "rev": "2543172",
-    "sha256": "0bby2g31l6n81v6zhg1znhdq5nkqrms935vcm3w69yfmlgbm1dr3",
-    "version": "0.6.2"
+    "path": "book-publisher-agency/0.6.4/ru_RU",
+    "rev": "2589035",
+    "sha256": "18zxdckdixwwh9dn7lfdp2jm78cvpkkmf44k5hnvf1bpwhjy4850",
+    "version": "0.6.4"
   },
   "book-publisher-agency-sr_RS": {
-    "path": "book-publisher-agency/0.6.2/sr_RS",
-    "rev": "2558630",
-    "sha256": "1aq1ccgy7g54gnjyncm2k71xvnjzb8xsfyjgvczijp7csjypdf0g",
-    "version": "0.6.2"
+    "path": "book-publisher-agency/0.6.4/sr_RS",
+    "rev": "2589036",
+    "sha256": "1lfr6a07ammbyrk22pq2jfgl1hhnqzrvvjwhrq3fc4zhbsl19plh",
+    "version": "0.6.4"
   },
   "book-publisher-agency-uk": {
-    "path": "book-publisher-agency/0.6.2/uk",
-    "rev": "2543174",
+    "path": "book-publisher-agency/0.6.4/uk",
+    "rev": "2589037",
     "sha256": "0p8pbja7rf4jrywf0pdjc2a34chmv7g9ma60mgy1diqfl1n727sr",
-    "version": "0.6.2"
+    "version": "0.6.4"
   },
   "book-publisher-es_ES": {
     "path": "book-publisher/0.6.8/es_ES",
@@ -57061,8 +57073,8 @@
   },
   "buddyx-nl_NL": {
     "path": "buddyx/5.3.0/nl_NL",
-    "rev": "2584758",
-    "sha256": "0pdn5yv0bdk8g505dy2n7wqjnxm1dkrq5kzkq35yj1nacmrbp5zf",
+    "rev": "2589650",
+    "sha256": "0nzvl552l5gywg8jgxyi3r230a5dhp73qw58kgl9chmlbw0s6c2s",
     "version": "5.3.0"
   },
   "buddyx-nl_NL_formal": {
@@ -63798,34 +63810,34 @@
     "version": "0.9.1"
   },
   "car-repair-nl_NL": {
-    "path": "car-repair/8.6.2/nl_NL",
-    "rev": "2484232",
-    "sha256": "0j50mz9c9xahkxgaqk5z2g5wjjvrxmrdw49q38wglrwcqh37cshx",
-    "version": "8.6.2"
+    "path": "car-repair/8.6.3/nl_NL",
+    "rev": "2589477",
+    "sha256": "0frjlryqj6xpmpq0avqvz3byg667x56hj5l6b3mis8g537sk4pm8",
+    "version": "8.6.3"
   },
   "car-repair-ru_RU": {
-    "path": "car-repair/8.6.2/ru_RU",
-    "rev": "2484233",
-    "sha256": "10dqjnkxkv0m7571z52bf3hk5l0wnl56539jh4ibi92ljgg6q4y1",
-    "version": "8.6.2"
+    "path": "car-repair/8.6.3/ru_RU",
+    "rev": "2589478",
+    "sha256": "13aak6xzh5nkr4c7nzb9sclkrlqp0h8cbrakqfbbbhd5w5lxs9sg",
+    "version": "8.6.3"
   },
   "car-repair-sr_RS": {
-    "path": "car-repair/8.6.2/sr_RS",
-    "rev": "2484234",
-    "sha256": "1fyph1sy8vkz0dxm0kfvy91yqhkw8v8lypxh6mk6q6hw2abl1rgq",
-    "version": "8.6.2"
+    "path": "car-repair/8.6.3/sr_RS",
+    "rev": "2589479",
+    "sha256": "1zzmydrgdwi7ixbkk142rrzlaraslvw0lmg3yw4ikr03p30nnjrh",
+    "version": "8.6.3"
   },
   "car-repair-sv_SE": {
-    "path": "car-repair/8.6.2/sv_SE",
-    "rev": "2484235",
+    "path": "car-repair/8.6.3/sv_SE",
+    "rev": "2589480",
     "sha256": "1x0mq5i1sgy59kppl36fgz9qailjmzw29vdw2jh3bw052gzlxk2c",
-    "version": "8.6.2"
+    "version": "8.6.3"
   },
   "car-repair-uk": {
-    "path": "car-repair/8.6.2/uk",
-    "rev": "2484236",
-    "sha256": "0p6bg4qsnip8lz94165dc3gxnap9dvgp40c6v6a3979cb0jc5zgr",
-    "version": "8.6.2"
+    "path": "car-repair/8.6.3/uk",
+    "rev": "2589481",
+    "sha256": "0w6kc8adwrm6ynq08lvna1z316f2d3zv6d6vh2m5caxqrl219hhp",
+    "version": "8.6.3"
   },
   "car-service-center-ru_RU": {
     "path": "car-service-center/4.1.8/ru_RU",
@@ -70801,8 +70813,8 @@
   },
   "cinema-theater-sv_SE": {
     "path": "cinema-theater/6.4.3/sv_SE",
-    "rev": "2521682",
-    "sha256": "05v5ga7gx5w9ilzw06w25czx0viwlhkfrbpq4l1yc7vi7cykrnlv",
+    "rev": "2589536",
+    "sha256": "1j6d7sp402cyhyrfi5rbpjmi97m6x9r2rzbc8k1gfnqs4xrl0s15",
     "version": "6.4.3"
   },
   "cinema-theater-uk": {
@@ -79212,22 +79224,22 @@
     "version": "4.4.8"
   },
   "construction-engineering-ru_RU": {
-    "path": "construction-engineering/6.6.2/ru_RU",
-    "rev": "2427341",
-    "sha256": "1biipbb694s8zaxsxpc81kcsfjfwjf3m9l3qycn2463ka9mrcx6k",
-    "version": "6.6.2"
+    "path": "construction-engineering/6.6.3/ru_RU",
+    "rev": "2589474",
+    "sha256": "1ayv60jk11bjx75lg6ixq1hf99gl8kvzg4951wdncsdby1p4n8rz",
+    "version": "6.6.3"
   },
   "construction-engineering-sr_RS": {
-    "path": "construction-engineering/6.6.2/sr_RS",
-    "rev": "2462567",
-    "sha256": "0cy060z3zdjq6p9wlqhj3jq17xq26lzm13jg10w1k83dz3n4zic6",
-    "version": "6.6.2"
+    "path": "construction-engineering/6.6.3/sr_RS",
+    "rev": "2589475",
+    "sha256": "1najv9cxpglxyjpjqcx47vblikkcjk4hy8w0b15vbnhg0kpa04w7",
+    "version": "6.6.3"
   },
   "construction-engineering-uk": {
-    "path": "construction-engineering/6.6.2/uk",
-    "rev": "2427343",
-    "sha256": "023w5d9q81lh5y9rcwif1yvr85rbps7klby5y5cjzlmklrxzzxlp",
-    "version": "6.6.2"
+    "path": "construction-engineering/6.6.3/uk",
+    "rev": "2589476",
+    "sha256": "15im118mmqbymbwazbqk6x24fqfqg5bpl5z2vzbi104cfxblp7n2",
+    "version": "6.6.3"
   },
   "construction-equipments-ru_RU": {
     "path": "construction-equipments/1.5.9/ru_RU",
@@ -79602,28 +79614,28 @@
     "version": "1.7.2"
   },
   "construction-renovation-ru_RU": {
-    "path": "construction-renovation/7.9.2/ru_RU",
-    "rev": "2427430",
-    "sha256": "1q2s6fai8s024byzni7gaixj9wd4zlxblx1qqk8darjq3j9zzji4",
-    "version": "7.9.2"
+    "path": "construction-renovation/7.9.3/ru_RU",
+    "rev": "2589470",
+    "sha256": "1wx7qm8v71j7gpr81pmz49a4p46s3ls4j00kbajby9kmczzl47y1",
+    "version": "7.9.3"
   },
   "construction-renovation-sr_RS": {
-    "path": "construction-renovation/7.9.2/sr_RS",
-    "rev": "2462577",
-    "sha256": "0kf1pnab2bj1w1kn3v2dhjwcpqazlzji5zydhv2108vsrmf85wm5",
-    "version": "7.9.2"
+    "path": "construction-renovation/7.9.3/sr_RS",
+    "rev": "2589471",
+    "sha256": "1gbqd6y4wwdih0hhd77fkwdi3yiw8mzjrr1h441wkq479r102ndr",
+    "version": "7.9.3"
   },
   "construction-renovation-sv_SE": {
-    "path": "construction-renovation/7.9.2/sv_SE",
-    "rev": "2427432",
-    "sha256": "1klcpf1a4zdg1x594svkicxz39s4vj9hlqv1kghjwcvgz2kqpasb",
-    "version": "7.9.2"
+    "path": "construction-renovation/7.9.3/sv_SE",
+    "rev": "2589535",
+    "sha256": "1ncq23w56726apk85fhid85lz1r5qgnw1jagic76s4nplmd04niy",
+    "version": "7.9.3"
   },
   "construction-renovation-uk": {
-    "path": "construction-renovation/7.9.2/uk",
-    "rev": "2427433",
-    "sha256": "0iyah1gdrd7r2abrp0k5wdim5aibwiqis0zzy184gyryc877z8vz",
-    "version": "7.9.2"
+    "path": "construction-renovation/7.9.3/uk",
+    "rev": "2589473",
+    "sha256": "0izcfqzikrmwdrmda552aqn97chp0j47l30x5zskgqqy1z4zrf7y",
+    "version": "7.9.3"
   },
   "construction-renovationx-ru_RU": {
     "path": "construction-renovationx/1.1.0/ru_RU",
@@ -100951,14 +100963,14 @@
   },
   "ecommerce-landing-page-nl_NL": {
     "path": "ecommerce-landing-page/0.9.1/nl_NL",
-    "rev": "2558382",
-    "sha256": "1qzr45cgvaf9d8qq0pqssdxxnwdcbgkd4aqbs2zv473z00ppmdvg",
+    "rev": "2589660",
+    "sha256": "1vm34fm9wm8rjhk4chhjjh9iz7qw9qmg1x3f8k6cga1byr1qx35l",
     "version": "0.9.1"
   },
   "ecommerce-landing-page-nl_NL_formal": {
     "path": "ecommerce-landing-page/0.9.1/nl_NL_formal",
-    "rev": "2558383",
-    "sha256": "1qad33cqjbc86vl2f5y80j9fd8pssgdil2576i60zpqcfgmk51vg",
+    "rev": "2589661",
+    "sha256": "04sffqqivvm3780m186ghp1207zma14f04dzg24d29nc2pvlbg45",
     "version": "0.9.1"
   },
   "ecommerce-landing-page-ru_RU": {
@@ -132798,16 +132810,16 @@
     "version": "1.4.8"
   },
   "ft-charity-ngo-ru_RU": {
-    "path": "ft-charity-ngo/1.0.20/ru_RU",
-    "rev": "2491973",
-    "sha256": "0wsc6k7as2sip8d975jvbdkpx4bpy2dyhx3cy2nh9i9vz3dzl0fn",
-    "version": "1.0.20"
+    "path": "ft-charity-ngo/1.0.21/ru_RU",
+    "rev": "2589540",
+    "sha256": "0asp1japfm31iik4ynmnnfvv7vlnbrm9n00sn2acnh54vjclf70q",
+    "version": "1.0.21"
   },
   "ft-charity-ngo-sr_RS": {
-    "path": "ft-charity-ngo/1.0.20/sr_RS",
-    "rev": "2491974",
-    "sha256": "1ji1rchsblphay3hnhz5ipfs8d79nnjslf7crzlmiyq7jqkc50b8",
-    "version": "1.0.20"
+    "path": "ft-charity-ngo/1.0.21/sr_RS",
+    "rev": "2589541",
+    "sha256": "19r89729fis0ygij6vl67dczkcidyl33893f6py9yscmzvjxl2nb",
+    "version": "1.0.21"
   },
   "ft-directory-listing-ru_RU": {
     "path": "ft-directory-listing/1.0.24/ru_RU",
@@ -133207,8 +133219,8 @@
   },
   "fully-green-es_ES": {
     "path": "fully-green/0.5/es_ES",
-    "rev": "2203449",
-    "sha256": "1byp6ifr7bdqw71l0cndpwdw4pa0594a8w8mgpczliafbdinjf5m",
+    "rev": "2588706",
+    "sha256": "1a2gwh8jm8q5gfdnhnizqyzjlj56mk462gswp0h3hy65c4bpr2di",
     "version": "0.5"
   },
   "fully-green-ru_RU": {
@@ -150516,22 +150528,22 @@
     "version": "1.6.3"
   },
   "home-appliances-store-ru_RU": {
-    "path": "home-appliances-store/3.6.9/ru_RU",
-    "rev": "2481725",
-    "sha256": "0zhmlw1rc1j5cm0mk5zx18g5qycfnwislr7l796np79690hgfw02",
-    "version": "3.6.9"
+    "path": "home-appliances-store/3.7.0/ru_RU",
+    "rev": "2589573",
+    "sha256": "0a32gskd9lcxskzsbyrk98zqxfr8nj9v6y0vg675cgxjps9k4mnn",
+    "version": "3.7.0"
   },
   "home-appliances-store-sr_RS": {
-    "path": "home-appliances-store/3.6.9/sr_RS",
-    "rev": "2489475",
+    "path": "home-appliances-store/3.7.0/sr_RS",
+    "rev": "2589574",
     "sha256": "1gqh7f660jvv9jl2mgsf1dwchr0lcsp06m0dprlbllgf6c23j507",
-    "version": "3.6.9"
+    "version": "3.7.0"
   },
   "home-appliances-store-uk": {
-    "path": "home-appliances-store/3.6.9/uk",
-    "rev": "2481727",
-    "sha256": "0qd4sjn5rmqviby6mi1zdbdb5r629184afvmgn8kg9j81jf312nv",
-    "version": "3.6.9"
+    "path": "home-appliances-store/3.7.0/uk",
+    "rev": "2589575",
+    "sha256": "054v1plpc24v3wwvwiqsgjhhknsscax47lph54h0lizbzjqj1394",
+    "version": "3.7.0"
   },
   "home-automation-ru_RU": {
     "path": "home-automation/6.3.6/ru_RU",
@@ -150918,22 +150930,22 @@
     "version": "5.5.5"
   },
   "home-reconstruction-ru_RU": {
-    "path": "home-reconstruction/6.4.4/ru_RU",
-    "rev": "2484540",
-    "sha256": "16igniazwzmkl34ri8hjqd7rjf1h1w5av1bsvj2rc5d85d934s3n",
-    "version": "6.4.4"
+    "path": "home-reconstruction/6.4.5/ru_RU",
+    "rev": "2589467",
+    "sha256": "0mrpx0m6dp4h3p8r7vl4m7c8ilflq658ga4ks9f9dv81b81h3igb",
+    "version": "6.4.5"
   },
   "home-reconstruction-sr_RS": {
-    "path": "home-reconstruction/6.4.4/sr_RS",
-    "rev": "2484541",
-    "sha256": "0r1qd7q8n1hc6znrr4p4zxbqg4ivxdcz2j2lzzkphdigzadj8ajh",
-    "version": "6.4.4"
+    "path": "home-reconstruction/6.4.5/sr_RS",
+    "rev": "2589468",
+    "sha256": "1ldyi33gca4amdfkr6sp14drxxaf315ji2xvra8q0lmrmwx9ls33",
+    "version": "6.4.5"
   },
   "home-reconstruction-uk": {
-    "path": "home-reconstruction/6.4.4/uk",
-    "rev": "2484542",
-    "sha256": "163ld6s8fvz5pg331ba440rwvfi3cjkkp8cga4537w84ivmwgx19",
-    "version": "6.4.4"
+    "path": "home-reconstruction/6.4.5/uk",
+    "rev": "2589469",
+    "sha256": "051ffs1miccgmcf6d55mjmjazj49b8la37yygynbry5b59riq1i1",
+    "version": "6.4.5"
   },
   "home-renovation-agency-ru_RU": {
     "path": "home-renovation-agency/3.5.9/ru_RU",
@@ -153055,8 +153067,8 @@
   },
   "hueman-fr_FR": {
     "path": "hueman/3.7.27/fr_FR",
-    "rev": "2543370",
-    "sha256": "1cr855xzn1ygcjjp94xbnp94if0advbh6z0db3237g7dazbppi8z",
+    "rev": "2588881",
+    "sha256": "0v7nj3clf7z9cf2qrmn44cn252rrirn5ynk5yi7awyavc9if1x6g",
     "version": "3.7.27"
   },
   "hueman-gl_ES": {
@@ -157236,154 +157248,154 @@
     "version": "1.1.5"
   },
   "inspiro-da_DK": {
-    "path": "inspiro/2.3.5/da_DK",
-    "rev": "2576720",
-    "sha256": "1qrbsbd5cj12znfyqaz9bs5kpgcnr8qdfqswp2l7agkyvfnyb5bq",
-    "version": "2.3.5"
+    "path": "inspiro/2.3.6/da_DK",
+    "rev": "2588382",
+    "sha256": "05mmnywbr8j3jc5agq1325lkjq5laa0p449g4s5gqsxa6yfjxqcx",
+    "version": "2.3.6"
   },
   "inspiro-de_DE": {
-    "path": "inspiro/2.3.5/de_DE",
-    "rev": "2578247",
-    "sha256": "0sqh4hdq7gjx23c44w30bazh1iwlygbyhdygl5axdfbmzidnn4zb",
-    "version": "2.3.5"
+    "path": "inspiro/2.3.6/de_DE",
+    "rev": "2588390",
+    "sha256": "0m866s9chyp5i06x6k13lcnx8x50i2wjgxnw6s182hssqibhbgi5",
+    "version": "2.3.6"
   },
   "inspiro-de_DE_formal": {
-    "path": "inspiro/2.3.5/de_DE_formal",
-    "rev": "2578258",
-    "sha256": "15jdd16l1kwq0pqb574l919fmz84bby2vin4z0pfzcj01p0br1cn",
-    "version": "2.3.5"
+    "path": "inspiro/2.3.6/de_DE_formal",
+    "rev": "2588391",
+    "sha256": "0rn9w6l720sh5wc73i4jn94np2549bbcsx0zfqy4wml0npv4qrv9",
+    "version": "2.3.6"
   },
   "inspiro-en_CA": {
-    "path": "inspiro/2.3.5/en_CA",
-    "rev": "2576723",
+    "path": "inspiro/2.3.6/en_CA",
+    "rev": "2588385",
     "sha256": "0g3qla0yipwzggj6z16rm80jba4xr7fx52cvn7pz2qr0ic3s50y2",
-    "version": "2.3.5"
+    "version": "2.3.6"
   },
   "inspiro-en_GB": {
-    "path": "inspiro/2.3.5/en_GB",
-    "rev": "2576725",
-    "sha256": "1nzxqhpwwh8xnlbc2xbjrn5bz3vv30k9yfwr2a4y81mg73h2l0z9",
-    "version": "2.3.5"
+    "path": "inspiro/2.3.6/en_GB",
+    "rev": "2588387",
+    "sha256": "1wvmmaf0k0qf3sdxck73dp3cb9f4q16lvrg3q5k97mh8i5pik6x5",
+    "version": "2.3.6"
   },
   "inspiro-en_ZA": {
-    "path": "inspiro/2.3.5/en_ZA",
-    "rev": "2576724",
-    "sha256": "1cvx67nk3pkv22blxhisqmvgsxc1wak0a3z50i92h8d1631i2msm",
-    "version": "2.3.5"
+    "path": "inspiro/2.3.6/en_ZA",
+    "rev": "2588386",
+    "sha256": "0hdklahk54f94jazz3gk7i9rn5bx47bgbf4kp05pjrpb2m5rz3wx",
+    "version": "2.3.6"
   },
   "inspiro-es_CL": {
-    "path": "inspiro/2.3.5/es_CL",
-    "rev": "2576737",
-    "sha256": "0vf7q547z7i070x04vnapqazaslwjacf96gw0kxj6nm74xgbf2dy",
-    "version": "2.3.5"
+    "path": "inspiro/2.3.6/es_CL",
+    "rev": "2588399",
+    "sha256": "04gm354h33j607ca6fwx4dgjbwp1j06bxa8fglwri4cbszfp03n7",
+    "version": "2.3.6"
   },
   "inspiro-es_CO": {
-    "path": "inspiro/2.3.5/es_CO",
-    "rev": "2576738",
-    "sha256": "00j4m3p5ib23m1xi7ylz6xnxiv03712cns19nvr2kmgwsvh151a7",
-    "version": "2.3.5"
+    "path": "inspiro/2.3.6/es_CO",
+    "rev": "2588400",
+    "sha256": "0v2na9ga5hbkckkjzc69ngjzypb7m6w4y8hin5w0cy1lz212vcgg",
+    "version": "2.3.6"
   },
   "inspiro-es_EC": {
-    "path": "inspiro/2.3.5/es_EC",
-    "rev": "2576739",
-    "sha256": "0z2cxc0kgrvz903j72jpdvsr9d79d98sdhqawi6ilq5p5gpbqcjq",
-    "version": "2.3.5"
+    "path": "inspiro/2.3.6/es_EC",
+    "rev": "2588401",
+    "sha256": "1arkpf0f4l6qzhi3j871kh1iqgli19mn2gxckq95fna1dl4gln3w",
+    "version": "2.3.6"
   },
   "inspiro-es_ES": {
-    "path": "inspiro/2.3.5/es_ES",
-    "rev": "2587535",
-    "sha256": "1n87zy1mx07zkpvs8hkq1qi0gqa356lp858jbasfzpciwc4mwdyf",
-    "version": "2.3.5"
+    "path": "inspiro/2.3.6/es_ES",
+    "rev": "2588403",
+    "sha256": "1zbz124b0rg8gdsj5xdf134zbiy9an16x7z3gi41dvmrab86mmcw",
+    "version": "2.3.6"
   },
   "inspiro-es_MX": {
-    "path": "inspiro/2.3.5/es_MX",
-    "rev": "2576740",
-    "sha256": "0g2dyplspyq0zavz48vrzw67df4d1dbrvf7njp4gm6pz7m4mffx2",
-    "version": "2.3.5"
+    "path": "inspiro/2.3.6/es_MX",
+    "rev": "2588402",
+    "sha256": "148v7084kn8d312svyqdy0krxrdbj2v2kwd0x166kr6b23qin6hq",
+    "version": "2.3.6"
   },
   "inspiro-es_VE": {
-    "path": "inspiro/2.3.5/es_VE",
-    "rev": "2576742",
-    "sha256": "1aahsgxs3bam2axalxwa83wydgyvndy8z3jq34spjdhy3p77y60f",
-    "version": "2.3.5"
+    "path": "inspiro/2.3.6/es_VE",
+    "rev": "2588404",
+    "sha256": "0lqj9wfj5wk345dkclvyxb0cx0ss4qw2wdjrnfxphgqzxh9ik75a",
+    "version": "2.3.6"
   },
   "inspiro-fr_FR": {
-    "path": "inspiro/2.3.5/fr_FR",
-    "rev": "2576726",
-    "sha256": "17vas5isn9nvf6vi0nri5l0p5mjbsszi7qcnfy5cpkgj4gzibm85",
-    "version": "2.3.5"
+    "path": "inspiro/2.3.6/fr_FR",
+    "rev": "2588388",
+    "sha256": "1v1nlv0x30f1c4xa837apgssnnnl66y2nh68rmrjfm6yzfrdvb70",
+    "version": "2.3.6"
   },
   "inspiro-gl_ES": {
-    "path": "inspiro/2.3.5/gl_ES",
-    "rev": "2584295",
-    "sha256": "1sphi1chrw8m2dpdfkr7nhbsq2fzd9vvyyyx08dmxdlr8khzb7fl",
-    "version": "2.3.5"
+    "path": "inspiro/2.3.6/gl_ES",
+    "rev": "2588389",
+    "sha256": "0bsicdr2303gw7676x0nf9mj39f92inhaihp4mwjhawgbixp5df1",
+    "version": "2.3.6"
   },
   "inspiro-it_IT": {
-    "path": "inspiro/2.3.5/it_IT",
-    "rev": "2576730",
-    "sha256": "0w2k2g6p5msflqi86n8xh6cq0yrv9rqa62wxxn89f50mkyzi2f16",
-    "version": "2.3.5"
+    "path": "inspiro/2.3.6/it_IT",
+    "rev": "2588392",
+    "sha256": "0mwrhvzjr89fxfjcsji2lkly5rnwfw8f02000089i1rnnvrpzl8g",
+    "version": "2.3.6"
   },
   "inspiro-ja": {
-    "path": "inspiro/2.3.5/ja",
-    "rev": "2576731",
-    "sha256": "1gs3lsyndkw66a8y0046jkwly0a7k7hl8axrimmk07l9k7g7ydgz",
-    "version": "2.3.5"
+    "path": "inspiro/2.3.6/ja",
+    "rev": "2588393",
+    "sha256": "14m8dyq58szffw1rnjr51mxdv7bs427bmvsr10wd0ywdxdqfzg43",
+    "version": "2.3.6"
   },
   "inspiro-lo": {
-    "path": "inspiro/2.3.5/lo",
-    "rev": "2576732",
-    "sha256": "1fccc6b0p5g4kggz12p1znspy1q45yd6zf0nzh3wbfpa79a7swyb",
-    "version": "2.3.5"
+    "path": "inspiro/2.3.6/lo",
+    "rev": "2588394",
+    "sha256": "1liq0bafmqlgq21nb8l9bxb2npsc9r184fn1k1diay96g8wwz0i4",
+    "version": "2.3.6"
   },
   "inspiro-nl_NL": {
-    "path": "inspiro/2.3.5/nl_NL",
-    "rev": "2577265",
-    "sha256": "11y01m8xvxlwzn76c0pxsbk75z1prjq7llmi48nz0p5nj6gird7c",
-    "version": "2.3.5"
+    "path": "inspiro/2.3.6/nl_NL",
+    "rev": "2588383",
+    "sha256": "0zl9r8fdc7gs23gsch0bhnsvmwgikigk6sw76pbhqxgk2wwbk0cn",
+    "version": "2.3.6"
   },
   "inspiro-nl_NL_formal": {
-    "path": "inspiro/2.3.5/nl_NL_formal",
-    "rev": "2576722",
-    "sha256": "1iakl004jjjm26ngbciqdndvrz25gl70l4vw4zc5l0yfd7dcrq4n",
-    "version": "2.3.5"
+    "path": "inspiro/2.3.6/nl_NL_formal",
+    "rev": "2588384",
+    "sha256": "00bm4ir5iqs9znwbvlkvgh59ycphgmdkcgr2p8vc7jsmbalf424y",
+    "version": "2.3.6"
   },
   "inspiro-pt_BR": {
-    "path": "inspiro/2.3.5/pt_BR",
-    "rev": "2576733",
-    "sha256": "07vk7pvl1dqm6ndwinhi6nr1grdnq0gvqzzraf7j0awdhx0slknl",
-    "version": "2.3.5"
+    "path": "inspiro/2.3.6/pt_BR",
+    "rev": "2588395",
+    "sha256": "0fz7njjjfbvhy149qqx885x4043i51c86k1vcnql98zj9xnmylma",
+    "version": "2.3.6"
   },
   "inspiro-ro_RO": {
-    "path": "inspiro/2.3.5/ro_RO",
-    "rev": "2576734",
-    "sha256": "1lg7wi42jh5fsxk4kca2mc8nzz86l72cpkhzbfmj96mk6zr7rj6l",
-    "version": "2.3.5"
+    "path": "inspiro/2.3.6/ro_RO",
+    "rev": "2588396",
+    "sha256": "1wc1v9a2bddlzh2gn5cdjcy8c7zifd4440xgs6jv8bi2p1djn5pr",
+    "version": "2.3.6"
   },
   "inspiro-ru_RU": {
-    "path": "inspiro/2.3.5/ru_RU",
-    "rev": "2576735",
-    "sha256": "1hz347xir3h4d69nxg80ypa6ha89n0krjkqbn3fi839mpzcg2ap4",
-    "version": "2.3.5"
+    "path": "inspiro/2.3.6/ru_RU",
+    "rev": "2588397",
+    "sha256": "0c1xx519z1686as7maiw181k7wcgqpxplxjc0brbbzbb8p33yzzn",
+    "version": "2.3.6"
   },
   "inspiro-sr_RS": {
-    "path": "inspiro/2.3.5/sr_RS",
-    "rev": "2576736",
-    "sha256": "06754j9rgv3jr4fis11avihzfn3p7yl3dy1ifzl7ssk9369ygfp8",
-    "version": "2.3.5"
+    "path": "inspiro/2.3.6/sr_RS",
+    "rev": "2588398",
+    "sha256": "14ac2557z6pv3wsw7img9wxqj6cmq0zwlv3695kyvhdlkbj9bszd",
+    "version": "2.3.6"
   },
   "inspiro-sv_SE": {
-    "path": "inspiro/2.3.5/sv_SE",
-    "rev": "2576744",
-    "sha256": "1s5z35n1fibxvf7afdm8w7rq1qadxc5cy55x30pcdi9y0dzgnli6",
-    "version": "2.3.5"
+    "path": "inspiro/2.3.6/sv_SE",
+    "rev": "2588405",
+    "sha256": "0kymg0ifg9mbd6mq863r20lp49v0f22hwknh72gjrwkb5rzm0vck",
+    "version": "2.3.6"
   },
   "inspiro-tr_TR": {
-    "path": "inspiro/2.3.5/tr_TR",
-    "rev": "2576747",
-    "sha256": "0kahis369nbllqgvwn1w30zhpkipwvsq4qwkbglx6i1j4rwz08f9",
-    "version": "2.3.5"
+    "path": "inspiro/2.3.6/tr_TR",
+    "rev": "2588406",
+    "sha256": "1pw8irbfis9vi7q7ckgskhi6ndwb9l4r2rjac91nwg0fnh7pcpwb",
+    "version": "2.3.6"
   },
   "instant-news-ru_RU": {
     "path": "instant-news/1.0.3/ru_RU",
@@ -164502,34 +164514,34 @@
     "version": "0.7.4"
   },
   "kandinsky-bento-de_DE": {
-    "path": "kandinsky-bento/1.0.6/de_DE",
-    "rev": "2216283",
-    "sha256": "04ajpn54zn38776jsa01haa2kwbs97gg4jmnmg0jhis1qxk6wry9",
-    "version": "1.0.6"
+    "path": "kandinsky-bento/1.0.7/de_DE",
+    "rev": "2588712",
+    "sha256": "0a185hybyx1fp082gnn805jlgkncaq2pgl8a8b53fcqdrjhwk4k2",
+    "version": "1.0.7"
   },
   "kandinsky-bento-es_CL": {
-    "path": "kandinsky-bento/1.0.6/es_CL",
-    "rev": "1818236",
-    "sha256": "1h5jwj9ichp80kx5v9d6bx7vmaf10arzzbyyf4f6jc49g79wx4js",
-    "version": "1.0.6"
+    "path": "kandinsky-bento/1.0.7/es_CL",
+    "rev": "2588715",
+    "sha256": "17435amm1yidyx9jq9jz4bfi2hmms4aki13r2zyqprpqz0cxs3jm",
+    "version": "1.0.7"
   },
   "kandinsky-bento-es_ES": {
-    "path": "kandinsky-bento/1.0.6/es_ES",
-    "rev": "1818237",
-    "sha256": "04mk7fqcvwzl7l2rmf4fcyvbwc09pmvbypqaq1p5vx4i044cz2qz",
-    "version": "1.0.6"
+    "path": "kandinsky-bento/1.0.7/es_ES",
+    "rev": "2588716",
+    "sha256": "127mvd9wx69ibbvy1vwnnwnmh46qa2cpbjpl9a9q15phvds5hp6h",
+    "version": "1.0.7"
   },
   "kandinsky-bento-ru_RU": {
-    "path": "kandinsky-bento/1.0.6/ru_RU",
-    "rev": "2066812",
-    "sha256": "0kc7bs1rj3137j3g15a66yx2n5fvyj0dm83qw3rqhswmckfqhl3l",
-    "version": "1.0.6"
+    "path": "kandinsky-bento/1.0.7/ru_RU",
+    "rev": "2588713",
+    "sha256": "18hknjyfdalv4c8fxcxb1kavm0z58b74qyv9hxfy8f68faqjyx0v",
+    "version": "1.0.7"
   },
   "kandinsky-bento-sr_RS": {
-    "path": "kandinsky-bento/1.0.6/sr_RS",
-    "rev": "2508069",
+    "path": "kandinsky-bento/1.0.7/sr_RS",
+    "rev": "2588714",
     "sha256": "0ggyd5w7kplv48ncyk67wasz5f69gcvmpp0xm7wkl7zi5c2zkfb3",
-    "version": "1.0.6"
+    "version": "1.0.7"
   },
   "kangaroo-en_AU": {
     "path": "kangaroo/0.04/en_AU",
@@ -175152,46 +175164,46 @@
     "version": "0.2.17"
   },
   "lms-academic-es_CL": {
-    "path": "lms-academic/1.0.17/es_CL",
-    "rev": "2491811",
+    "path": "lms-academic/1.0.18/es_CL",
+    "rev": "2588731",
     "sha256": "07gvaa20nj2x0nfg4vmb1rpvpcv15rab06dsqv5l759rr49qpr9b",
-    "version": "1.0.17"
+    "version": "1.0.18"
   },
   "lms-academic-es_CO": {
-    "path": "lms-academic/1.0.17/es_CO",
-    "rev": "2491812",
+    "path": "lms-academic/1.0.18/es_CO",
+    "rev": "2588732",
     "sha256": "1cplsb5jv7jb9ay03mqbb7jmvh8dmadq6iwby8nsd6s3x5r1h8bc",
-    "version": "1.0.17"
+    "version": "1.0.18"
   },
   "lms-academic-es_EC": {
-    "path": "lms-academic/1.0.17/es_EC",
-    "rev": "2491813",
+    "path": "lms-academic/1.0.18/es_EC",
+    "rev": "2588733",
     "sha256": "0r66gsiwyxdajjlc4ri7a84xfxakwjagjvln2kdvpavggvca5nfv",
-    "version": "1.0.17"
+    "version": "1.0.18"
   },
   "lms-academic-es_ES": {
-    "path": "lms-academic/1.0.17/es_ES",
-    "rev": "2491814",
-    "sha256": "1r17snd08lvxdyb0zr3gwnr0s3w5hivjbf0brazibpvb8qwxzqns",
-    "version": "1.0.17"
+    "path": "lms-academic/1.0.18/es_ES",
+    "rev": "2588734",
+    "sha256": "1mkx4wkajm16nkanac809q56zs9cb1ysa8yxl0fwmmqnwd4d4vsi",
+    "version": "1.0.18"
   },
   "lms-academic-es_VE": {
-    "path": "lms-academic/1.0.17/es_VE",
-    "rev": "2491815",
+    "path": "lms-academic/1.0.18/es_VE",
+    "rev": "2588735",
     "sha256": "1xv2q2gac24c88gmmpc0ndpakwv34767v968kk57i9hnmvfwnnp3",
-    "version": "1.0.17"
+    "version": "1.0.18"
   },
   "lms-academic-ru_RU": {
-    "path": "lms-academic/1.0.17/ru_RU",
-    "rev": "2491809",
+    "path": "lms-academic/1.0.18/ru_RU",
+    "rev": "2588729",
     "sha256": "18lsnckwpwfm0yc0rcvdv2jypwa38rb1w6iw2i51zbj5rh4fsqbx",
-    "version": "1.0.17"
+    "version": "1.0.18"
   },
   "lms-academic-sr_RS": {
-    "path": "lms-academic/1.0.17/sr_RS",
-    "rev": "2491810",
+    "path": "lms-academic/1.0.18/sr_RS",
+    "rev": "2588730",
     "sha256": "08iw8pmwkkjfha3g2wi4c5pvs88y1mqb90nndpzz2xk50khsci2b",
-    "version": "1.0.17"
+    "version": "1.0.18"
   },
   "lms-academy-nl_NL": {
     "path": "lms-academy/1.4.9/nl_NL",
@@ -175237,14 +175249,14 @@
   },
   "lms-education-courses-nl_NL": {
     "path": "lms-education-courses/0.7.1/nl_NL",
-    "rev": "2558389",
-    "sha256": "0y4mrifyh4g3p2p6cf69cnhqsipyifwinpvh6axf444vq3jbmwd2",
+    "rev": "2589658",
+    "sha256": "0shnldx4q0rpnahf85gnk9dpxf7cpa41hy3rmix4x4d0vv7bix8x",
     "version": "0.7.1"
   },
   "lms-education-courses-nl_NL_formal": {
     "path": "lms-education-courses/0.7.1/nl_NL_formal",
-    "rev": "2558390",
-    "sha256": "12z5468pd2yjrkkwn9zz99vknsgk9cc39zxpjz4dgjmy95bxsq63",
+    "rev": "2589659",
+    "sha256": "1jyzp3dxmqi10h84bd20sxabq3k11039q3dgh6l7cjipqakcfb6b",
     "version": "0.7.1"
   },
   "lms-education-courses-ru_RU": {
@@ -195768,22 +195780,22 @@
     "version": "1.0.7"
   },
   "motorcycle-repair-ru_RU": {
-    "path": "motorcycle-repair/3.6.8/ru_RU",
-    "rev": "2488005",
-    "sha256": "1ahl42d15a727m146xfg0xdqhpznjpjlfijlfhs7rpzby1624xh8",
-    "version": "3.6.8"
+    "path": "motorcycle-repair/3.6.9/ru_RU",
+    "rev": "2589548",
+    "sha256": "104j7w3kj4h69awdnky9sf5sx145aig19djzj5s80c81widmp5gp",
+    "version": "3.6.9"
   },
   "motorcycle-repair-sr_RS": {
-    "path": "motorcycle-repair/3.6.8/sr_RS",
-    "rev": "2489458",
+    "path": "motorcycle-repair/3.6.9/sr_RS",
+    "rev": "2589549",
     "sha256": "0qbv3db4slkn1902f4axyxkg0nicfrgmbgv75i9vpnsfgww4c2i6",
-    "version": "3.6.8"
+    "version": "3.6.9"
   },
   "motorcycle-repair-uk": {
-    "path": "motorcycle-repair/3.6.8/uk",
-    "rev": "2488007",
-    "sha256": "0m03rnvkn0ywvnr8m6fcx4764hh0yja9id8rawiy3gbzz150cw43",
-    "version": "3.6.8"
+    "path": "motorcycle-repair/3.6.9/uk",
+    "rev": "2589550",
+    "sha256": "0pv44dq088g7f3ji466g459ydgr8yzrilq6w9nvawqbfxm3iav3k",
+    "version": "3.6.9"
   },
   "motospeed-ru_RU": {
     "path": "motospeed/1.5.4/ru_RU",
@@ -206335,8 +206347,8 @@
   },
   "newsflux-es_ES": {
     "path": "newsflux/0.3/es_ES",
-    "rev": "2547764",
-    "sha256": "1gz0kri3hr3yh095nd5naz9fiwsa45d73k3xsibnwpb63bhian6q",
+    "rev": "2588705",
+    "sha256": "1mw0ccg7bhr0syrd2c12fv80g7djdjlzdh8fhy3jga429k8lvzbc",
     "version": "0.3"
   },
   "newsflux-gl_ES": {
@@ -219397,8 +219409,8 @@
   },
   "onedream-es_ES": {
     "path": "onedream/1.4/es_ES",
-    "rev": "2153863",
-    "sha256": "123dpjqpim6jqj3cfp9f3fdg3g57ppqjkwdi0izlxdx85bmskv9x",
+    "rev": "2588709",
+    "sha256": "1rs1cdl8y76bzp5h6dv7p921fm1pkhbvj8lgxsc2myz8i6ljcazf",
     "version": "1.4"
   },
   "onedream-es_MX": {
@@ -220278,22 +220290,22 @@
     "version": "1.0.3"
   },
   "online-courses-hub-ru_RU": {
-    "path": "online-courses-hub/6.1.3/ru_RU",
-    "rev": "2427539",
-    "sha256": "0agv4vdjz9hagh0hgf7d8nrni1kmpv7b1q7p29lgf30lyxqvb3fr",
-    "version": "6.1.3"
+    "path": "online-courses-hub/6.1.4/ru_RU",
+    "rev": "2589464",
+    "sha256": "09f97kdz4ki92xp7qbh107vpxb18s2fbjwajjrsfls6j7lsigl02",
+    "version": "6.1.4"
   },
   "online-courses-hub-sr_RS": {
-    "path": "online-courses-hub/6.1.3/sr_RS",
-    "rev": "2466421",
-    "sha256": "0y9i0yx4ih448xrhvwajx6v362c7ri62b23jbxczpyr5qf75q0zd",
-    "version": "6.1.3"
+    "path": "online-courses-hub/6.1.4/sr_RS",
+    "rev": "2589465",
+    "sha256": "19kzcm7wznsc24c2p62bfrmd3h23s1ssc8kafkx0m8f6qqx85axm",
+    "version": "6.1.4"
   },
   "online-courses-hub-uk": {
-    "path": "online-courses-hub/6.1.3/uk",
-    "rev": "2427541",
-    "sha256": "1qdw7yq5fd56251w7i42n6c4jj01gj0kr00z76sr73anccvxy5aj",
-    "version": "6.1.3"
+    "path": "online-courses-hub/6.1.4/uk",
+    "rev": "2589466",
+    "sha256": "1ldq3fc5gfig8bkvhb61pjq9615lml1f04xvazjgm5jg8spcma31",
+    "version": "6.1.4"
   },
   "online-documentation-lo": {
     "path": "online-documentation/2.1.8/lo",
@@ -221196,22 +221208,22 @@
     "version": "1.0.1"
   },
   "online-sneaker-shop-ru_RU": {
-    "path": "online-sneaker-shop/3.3.8/ru_RU",
-    "rev": "2481748",
-    "sha256": "02hvfc2bvfbvsx5d3fmfzjy6q8xi81wywvv3p7xpflj0mwn3lrrr",
-    "version": "3.3.8"
+    "path": "online-sneaker-shop/3.3.9/ru_RU",
+    "rev": "2589544",
+    "sha256": "1ry55j4fbq3c90w8qkj73glzhkfmk8h0xij4s28qn7dmgapzd780",
+    "version": "3.3.9"
   },
   "online-sneaker-shop-sr_RS": {
-    "path": "online-sneaker-shop/3.3.8/sr_RS",
-    "rev": "2489478",
+    "path": "online-sneaker-shop/3.3.9/sr_RS",
+    "rev": "2589545",
     "sha256": "0249dh12warwrh5jpwjyfv394wy1kr1w4ya2g6g0xav27xlv9z3f",
-    "version": "3.3.8"
+    "version": "3.3.9"
   },
   "online-sneaker-shop-uk": {
-    "path": "online-sneaker-shop/3.3.8/uk",
-    "rev": "2481750",
-    "sha256": "1kyqyi0l973f6gqn7136bmpy2dx06s18zn99snlbzxll4wqqbqn9",
-    "version": "3.3.8"
+    "path": "online-sneaker-shop/3.3.9/uk",
+    "rev": "2589546",
+    "sha256": "1axy3hi59wla4sma2v92f3nn1l3syn9hxhxxgbd81wrgslaf3b8x",
+    "version": "3.3.9"
   },
   "online-startup-agency-ru_RU": {
     "path": "online-startup-agency/2.2.8/ru_RU",
@@ -224941,8 +224953,8 @@
   },
   "page-builder-framework-nl_NL": {
     "path": "page-builder-framework/2.12.3/nl_NL",
-    "rev": "2573243",
-    "sha256": "0w4szsjwdvc8n1fc8sns10iqz000r6icmgk6yi7k970bskqnnhw0",
+    "rev": "2589539",
+    "sha256": "0l4b4c9mddfycac1m5y3v5akr2prmhab0cg5v9lhg608psbckamk",
     "version": "2.12.3"
   },
   "page-builder-framework-nl_NL_formal": {
@@ -239389,8 +239401,8 @@
   },
   "property-builder-sv_SE": {
     "path": "property-builder/2.7.5/sv_SE",
-    "rev": "2524912",
-    "sha256": "1nkqb6d7p9l0mw065d87mk7856m4kc5ishqrh663n20zwhqr7fq4",
+    "rev": "2589534",
+    "sha256": "0j45lpk9nhj5b71m88ca24dd7vkfpgc9cnv25r4znzabga5d38pz",
     "version": "2.7.5"
   },
   "property-builder-uk": {
@@ -258625,8 +258637,8 @@
   },
   "semplicemente-es_ES": {
     "path": "semplicemente/2.1.8/es_ES",
-    "rev": "2411953",
-    "sha256": "06v1a5a17hzs8zpwj6yfskjwqi165akbq54ak4v0jhgzmxniqy6p",
+    "rev": "2588736",
+    "sha256": "05h5imy1hxpwn6llkrcd7g9ap4vdsiiqfwmnd2iza39yzx7rbzza",
     "version": "2.1.8"
   },
   "semplicemente-es_MX": {
@@ -283525,8 +283537,8 @@
   },
   "startup-shop-es_ES": {
     "path": "startup-shop/1.3.9/es_ES",
-    "rev": "2494541",
-    "sha256": "09nacwgls62fxf45gyffyq9r3kdkmcycc4mi7b33306shbrf0sr9",
+    "rev": "2588718",
+    "sha256": "0c12rca0lcxlkcs7lqi1m6d68f0m7gajrssdqga6zga8y6f241lz",
     "version": "1.3.9"
   },
   "startup-shop-es_VE": {
@@ -300571,8 +300583,8 @@
   },
   "travel-hub-es_ES": {
     "path": "travel-hub/8.5.4/es_ES",
-    "rev": "2525985",
-    "sha256": "1cnaj339j0han4sb4wa4dg508sl0si6iqgi1hpgh96n2x8n88ila",
+    "rev": "2589463",
+    "sha256": "1abx0l4233wmd8krqwqrplj8f0ry8km6ydhizv70lci3cb3anybb",
     "version": "8.5.4"
   },
   "travel-hub-es_VE": {
@@ -320017,14 +320029,14 @@
   },
   "vw-clothing-store-nl_NL": {
     "path": "vw-clothing-store/0.7.6/nl_NL",
-    "rev": "2545430",
-    "sha256": "119agcq555d1m6nlsd4mqxcinmmbi1cf2d8bxv35cjs5w2ijgljc",
+    "rev": "2589656",
+    "sha256": "14i1qpfwb5r3h2i3b9nfr3hb889zgr4bq6k0lk7cl3lhfhv6q1yd",
     "version": "0.7.6"
   },
   "vw-clothing-store-nl_NL_formal": {
     "path": "vw-clothing-store/0.7.6/nl_NL_formal",
-    "rev": "2546333",
-    "sha256": "1cj7paiihwdb0lhigh29bjrjimzdc12h73cs477ndx7waa3l2523",
+    "rev": "2589657",
+    "sha256": "1ql81sb13fj0gmvg23v88v8sxjv7d6q4bhwvg5dmw6ny9zmqfcdq",
     "version": "0.7.6"
   },
   "vw-clothing-store-ru_RU": {
